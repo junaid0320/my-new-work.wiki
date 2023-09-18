@@ -1,0 +1,1 @@
+my name is junaid ahmad i belong from chitral now live at karchi
